@@ -141,7 +141,7 @@ margin-right: 20%;
   color: white;
   margin-left: 40%;
   margin-right: 40%;
-
+}
 
 .prediccion::first-letter {
   text-transform: uppercase;
@@ -166,7 +166,6 @@ margin-right: 20%;
 }
 
 #singlecover {
+height: 100px;
 
-weight: 1px;
-text-align: center;
 }
