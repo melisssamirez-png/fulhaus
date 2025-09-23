@@ -58,7 +58,7 @@ const frases = [
   "Aun con una voz cautivante, Isabel es la tecladista de nuestra banda. Nació en Barrancabermeja el 18 de enero de 2005. Estudia música en la Universidad de Los Andes. Fue el segundo mejor ICFES DE Barrancabermeja.",
   "Aunque toca 25 instrumentos, en este caso, es el baterista de la banda. Nació en Bogotá el 2 de septiembre de 2005. Estudia música en la Universidad de Los Andes y tiene una gatita llamada Mila",
   "Es nuestro guitarrista por excelencia. Nació en Bogotá el 16 de septiembre de 2005. Estudia música en la Universidad de los Andes. Tiene un hermano gemelo.",
-  "La vocalista de la banda. Nació en Cai el 18 de febrero dde 2006. Estudia música en la Universidad de Los Andes. Sabe contar hasta 10 en mandarín.",
+  "La vocalista de la banda. Nació en Cali el 18 de febrero dde 2006. Estudia música en la Universidad de Los Andes. Sabe contar hasta 10 en mandarín.",
 
 ];
 
