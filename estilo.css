@@ -214,17 +214,35 @@ font-size: 2.5em;
 margin-bottom: 5vh;
 }
 
-#letra {
-width: 31vw;
-align-items: column;
-gap: 2vh;
-}
 
 #video {
 display: flex;              /* Con flex se alinea el contenido */
   justify-content: center;    /* Centra horizontalmente */
-  align-items: center;        /* Centra verticalmente (si hay altura disponible) */
+  align-items: center; 
+  margin-bottom:10vh;       /* Centra verticalmente (si hay altura disponible) */
 
 }
+
+#leyenda {
+font-size: 1.5em;
+color: white;
+margin-left: 35%;
+margin-right: 35%;
+}
+
+#letra {
+width: 31vw;
+align-items: column;
+margin-top: 8vh;
+}
+
+#garabatos {
+margin-top: 8vh;
+  font-size: 1.5em;
+  color: white;
+  margin-bottom: 8vh;
+}
+
+
 
 
