@@ -170,13 +170,42 @@ width: 50vh;
 }
 
 #HijodelSol {
-color:white
+color:white;
+margin-top: 0;
 }
 
 #HijodelSol1 {
-
   font-family: "libertinus Keyboard";
   color: white;
   font-weight: 100;
+ 
+}
 
+#contenedor3 {
+   display: flex;
+  justify-content: center; /* centra en horizontal */
+  align-items: center;     /* alinea en vertical */
+        
+}
+
+
+
+#SPOTIFY {
+width: 10vh; 
+text-align: center;
+  margin-top: -1.1vh; /* súbelo 1vh, ajusta el valor */
+
+}
+
+#APPLE {
+width: 6vh;
+text-align: center;
+margin-top: 1vh;
+margin-left: 0.5vh; 
+}
+
+#youtube {
+  width: 9vh;
+  margin-top: -0.5vh;
+  margin-left: 1.5vh;
 }
