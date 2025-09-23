@@ -159,13 +159,24 @@ margin-right: 20%;
 }
 
 #contenedor2 {
-  margin: 100%;
+  margin: 0 auto;
   text-align: center;
-
+  margin-top: 5%
 
 }
 
 #singlecover {
-height: 100px;
+width: 50vh;
+}
+
+#HijodelSol {
+color:white
+}
+
+#HijodelSol1 {
+
+  font-family: "libertinus Keyboard";
+  color: white;
+  font-weight: 100;
 
 }
