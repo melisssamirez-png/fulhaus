@@ -187,9 +187,6 @@ margin-top: 0;
   align-items: center;     /* alinea en vertical */
         
 }
-
-
-
 #SPOTIFY {
 width: 10vh; 
 text-align: center;
@@ -209,3 +206,25 @@ margin-left: 0.5vh;
   margin-top: -0.5vh;
   margin-left: 1.5vh;
 }
+
+#Nuestrahistoria {
+color: white;
+margin-top: 10vh;
+font-size: 2.5em;
+margin-bottom: 5vh;
+}
+
+#letra {
+width: 31vw;
+align-items: column;
+gap: 2vh;
+}
+
+#video {
+display: flex;              /* Con flex se alinea el contenido */
+  justify-content: center;    /* Centra horizontalmente */
+  align-items: center;        /* Centra verticalmente (si hay altura disponible) */
+
+}
+
+
